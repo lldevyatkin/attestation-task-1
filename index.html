@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поиск ключевых слов</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form class="search-panel">
+
+    <div class="title">
+        ПАРАМЕТРЫ
+    </div>
+
+    <!-- верхняя строка -->
+
+    <div class="top-row">
+
+        <div class="field keyword-field">
+
+            <label>
+                Ключевое слово:
+                <span class="tooltip">
+                    ?
+                    <span class="tooltip-text">
+                        Укажите ключевое слово (термин) или его фрагмент
+                    </span>
+                </span>
+            </label>
+
+            <input type="text">
+
+        </div>
+
+        <div class="field metrics-field">
+
+            <label>
+                Показатели:
+                <span class="tooltip">
+                    ?
+                    <span class="tooltip-text">
+                        По какой базе данных рассчитывается число публикаций
+                    </span>
+                </span>
+            </label>
+
+            <select>
+                <option>по ядру РИНЦ</option>
+                <option selected>по РИНЦ</option>
+                <option>по elibrary.ru</option>
+            </select>
+
+        </div>
+
+    </div>
+
+    <!-- Неижняя строка -->
+
+    <div class="bottom-row">
+
+        <div class="field sort-field">
+
+            <label>Сортировка:</label>
+
+            <select>
+                <option>по ключевому слову</option>
+                <option selected>по числу публикаций</option>
+            </select>
+
+        </div>
+
+        <div class="field order-field">
+
+            <label>Порядок:</label>
+
+            <select>
+                <option>по возрастанию</option>
+                <option selected>по убыванию</option>
+            </select>
+
+        </div>
+
+        <button type="reset" class="btn blue-btn clear-btn">
+            Очистить
+        </button>
+
+        <button type="submit" class="btn red-btn">
+            Поиск
+        </button>
+
+    </div>
+
+</form>
+
+</body>
+</html>
